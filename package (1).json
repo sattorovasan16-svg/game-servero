@@ -1,0 +1,15 @@
+{
+  "name": "game-server",
+  "version": "1.0.0",
+  "description": "Игровой сервер комнат: дуэль, битва отрядов, королевская битва",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "ws": "^8.18.0"
+  }
+}
